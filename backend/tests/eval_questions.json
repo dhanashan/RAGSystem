@@ -1,0 +1,14 @@
+[
+  {
+    "question": "How many days of paid vacation do full-time employees receive per year?",
+    "expected_doc": "handbook.md"
+  },
+  {
+    "question": "What is the expense limit for team lunches without manager approval?",
+    "expected_doc": "expenses.txt"
+  },
+  {
+    "question": "How long are database backups retained?",
+    "expected_doc": "security.md"
+  }
+]
